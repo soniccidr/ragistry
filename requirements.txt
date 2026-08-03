@@ -1,0 +1,4 @@
+qdrant-client>=1.7
+requests>=2.31
+PyYAML>=6.0
+mcp[cli]>=1.2
